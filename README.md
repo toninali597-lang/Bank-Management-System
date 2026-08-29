@@ -1,4 +1,7 @@
 # 🏦 Bank Management System
+<p align="center">
+  <img src="./amg.banke.png" width="700">
+</p>
 
 A console-based **Bank Management System** developed in **C++** using **Visual Studio**.
 
